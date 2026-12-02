@@ -36,15 +36,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/10.5281-zenodo.23935003/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.23935003-counterexamples-to-conjectures-3-and-4-of-huang-stoica-xia-and-zhong-arxiv/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23935003/huang-stoica-xia-zhong-2020-tree-equations-nonconstant/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23935003/huang-stoica-xia-zhong-2020-tree-equations-nonconstant/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23935003-counterexamples-to-conjectures-3-and-4-of-huang-stoica-xia-and-zhong-arxiv/huang-stoica-xia-zhong-2020-tree-equations-nonconstant/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23935003-counterexamples-to-conjectures-3-and-4-of-huang-stoica-xia-and-zhong-arxiv/huang-stoica-xia-zhong-2020-tree-equations-nonconstant/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/10.5281-zenodo.23935003/huang-stoica-xia-zhong-2020-tree-equations-nonconstant/slides/) ([sources](books/huang-stoica-xia-zhong-2020-tree-equations-nonconstant/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23935003/huang-stoica-xia-zhong-2020-tree-equations-nonconstant/films/) ([sources](books/huang-stoica-xia-zhong-2020-tree-equations-nonconstant/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.23935003-counterexamples-to-conjectures-3-and-4-of-huang-stoica-xia-and-zhong-arxiv/huang-stoica-xia-zhong-2020-tree-equations-nonconstant/slides/) ([sources](books/huang-stoica-xia-zhong-2020-tree-equations-nonconstant/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23935003-counterexamples-to-conjectures-3-and-4-of-huang-stoica-xia-and-zhong-arxiv/huang-stoica-xia-zhong-2020-tree-equations-nonconstant/films/) ([sources](books/huang-stoica-xia-zhong-2020-tree-equations-nonconstant/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23935003/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23935003-counterexamples-to-conjectures-3-and-4-of-huang-stoica-xia-and-zhong-arxiv/mathesis-materials.json).
 
 ## Book and formalization
 
